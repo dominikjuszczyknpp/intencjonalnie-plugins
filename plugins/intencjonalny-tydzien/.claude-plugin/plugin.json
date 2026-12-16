@@ -1,0 +1,12 @@
+{
+  "name": "intencjonalny-tydzien",
+  "displayName": "Intencjonalny tydzień",
+  "version": "0.2.0",
+  "description": "Prowadzony przegląd tygodnia: podsumowanie, wnioski, plan i 3 intencje. Działa z kalendarzem i aplikacją do zadań albo samą rozmową.",
+  "author": {
+    "name": "Dominik Juszczyk",
+    "url": "https://intencjonalnie.pl"
+  },
+  "homepage": "https://intencjonalnie.pl",
+  "license": "CC-BY-NC-4.0"
+}

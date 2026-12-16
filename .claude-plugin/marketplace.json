@@ -1,0 +1,20 @@
+{
+  "name": "intencjonalnie",
+  "description": "Narzędzia Intencjonalnie: od wiedzy do działania.",
+  "owner": {
+    "name": "Dominik Juszczyk",
+    "url": "https://intencjonalnie.pl"
+  },
+  "plugins": [
+    {
+      "name": "intencjonalny-tydzien",
+      "source": "./plugins/intencjonalny-tydzien",
+      "description": "Prowadzony przegląd tygodnia: podsumowanie, wnioski, plan i 3 intencje."
+    },
+    {
+      "name": "rozmowy-z-pracownikami",
+      "source": "./plugins/rozmowy-z-pracownikami",
+      "description": "Skille dla menedżerów do rozmów z pracownikami. Na start: spotkanie 1:1."
+    }
+  ]
+}

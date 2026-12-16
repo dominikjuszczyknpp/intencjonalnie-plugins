@@ -1,0 +1,9 @@
+{
+  "name": "rozmowy-z-pracownikami",
+  "displayName": "Rozmowy z pracownikami",
+  "version": "0.1.0",
+  "description": "Skille dla menedżerów do przygotowania rozmów z pracownikami. Na start: przygotowanie i podsumowanie spotkania 1:1.",
+  "author": { "name": "Dominik Juszczyk", "url": "https://intencjonalnie.pl" },
+  "homepage": "https://intencjonalnie.pl",
+  "license": "CC-BY-NC-4.0"
+}
