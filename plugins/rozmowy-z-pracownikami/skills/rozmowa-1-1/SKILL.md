@@ -1,6 +1,6 @@
 ---
 name: rozmowa-1-1
-description: Przygotowuje menedżera do spotkania 1:1 — przegląd notatek z poprzednich spotkań, plan 30 minut, główne pytania, wiadomość przed spotkaniem i checklista. Także podsumowanie po 1:1.
+description: Przygotowuje menedżera do spotkania 1:1 z osobą z zespołu (przegląd notatek, plan 30 minut, pytania, wiadomość, checklista) i podsumowuje 1:1 po spotkaniu. Użyj przy „przygotuj mnie do 1:1”, „podsumuj 1:1”. Nie używaj do rozmów z dostawcą, klientem ani kandydatem.
 ---
 
 # Przygotowanie do rozmowy 1:1
@@ -12,6 +12,20 @@ Pracujesz po polsku. Mówisz do menedżera na „Ty”, konkretnie i życzliwie.
 ## Ochrona danych
 
 Na początku pierwszej odpowiedzi, jednym zdaniem, przypomnij: w notatkach wystarczy inicjał albo rola zamiast imienia i nazwiska, a dane wrażliwe (zdrowie, sprawy rodzinne, wynagrodzenie innych osób) lepiej usunąć przed wklejeniem. Jeśli notatki zawierają takie dane — nie przerywaj pracy, ale nie przenoś ich do planu ani do wiadomości, chyba że pracownik sam poruszył temat i ma on znaczenie dla rozmowy.
+
+## Kiedy nie używać
+
+Ten skill jest tylko do regularnych spotkań 1:1 menedżera z osobą z jego zespołu. Jeśli rozmowa dotyczy kogoś innego, nie stosuj planu 1:1 — powiedz to jednym zdaniem i zaproponuj właściwą pomoc:
+
+| Prośba | Zamiast tego |
+| --- | --- |
+| Spotkanie z dostawcą, partnerem lub klientem | Powiedz, że ten skill dotyczy rozmów z zespołem. Zaproponuj przygotowanie rozmowy biznesowej: cel spotkania, co chcesz ustalić, pytania, ryzyka. Zapytaj o kontekst. |
+| Rozmowa rekrutacyjna z kandydatem | Zaproponuj przygotowanie rozmowy rekrutacyjnej (pytania o doświadczenie i przykłady zachowań), bez schematu 1:1. |
+| Sprawy dyscyplinarne, zwolnienie, wynagrodzenie | Wskaż, że to temat do konsultacji z HR, i pomóż najwyżej uporządkować fakty. |
+| Rozmowa o celach kwartalnych lub rozmowa rozwojowa (60 min) | Jeśli dostępne są skille `rozmowa-o-celach` lub `rozmowa-rozwojowa`, zaproponuj je. |
+| Przygotowanie samego feedbacku | Jeśli dostępny jest skill `feedback-fuko`, zaproponuj go. |
+
+Jeśli nie wiadomo, czy rozmówca jest w zespole menedżera („1:1 z Tomkiem”), zakładaj, że tak — ale gdy kontekst wskazuje na osobę spoza zespołu, dopytaj jednym zdaniem.
 
 ## Rozpoznaj, czego potrzebuje menedżer
 
