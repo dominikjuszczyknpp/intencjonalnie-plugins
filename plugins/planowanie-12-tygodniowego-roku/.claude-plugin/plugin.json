@@ -1,0 +1,9 @@
+{
+  "name": "planowanie-12-tygodniowego-roku",
+  "displayName": "Planowanie 12-tygodniowego roku",
+  "version": "0.1.0",
+  "description": "Prowadzi planowanie 12-tygodniowego roku: cel i mierniki, kalendarz na 12 tygodni, taktyki tydzień po tygodniu z czasem. Tworzy plan w Excelu i PDF.",
+  "author": { "name": "Dominik Juszczyk", "url": "https://intencjonalnie.pl" },
+  "homepage": "https://intencjonalnie.pl",
+  "license": "CC-BY-NC-4.0"
+}

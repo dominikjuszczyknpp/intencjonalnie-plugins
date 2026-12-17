@@ -15,6 +15,11 @@
       "name": "rozmowy-z-pracownikami",
       "source": "./plugins/rozmowy-z-pracownikami",
       "description": "Skille dla menedżerów do rozmów z pracownikami. Na start: spotkanie 1:1."
+    },
+    {
+      "name": "planowanie-12-tygodniowego-roku",
+      "source": "./plugins/planowanie-12-tygodniowego-roku",
+      "description": "Planowanie 12-tygodniowego roku: cel, kalendarz, taktyki z czasem, plan w Excelu i PDF."
     }
   ]
 }

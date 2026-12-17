@@ -1,0 +1,169 @@
+{
+  "imie": "Ola (przykład)",
+  "start": "2027-01-04",
+  "cele": [
+    {
+      "nazwa": "Mam 3 nowych klientów na ilustracje do książek dla dzieci",
+      "dlaczego": "Chcę uniezależnić się od jednego wydawnictwa, które daje mi dziś 80% zleceń.",
+      "mierniki": [
+        "40 wysłanych portfolio",
+        "8 rozmów z wydawnictwami",
+        "3 podpisane umowy do T12"
+      ]
+    },
+    {
+      "nazwa": "Przebiegam 10 km poniżej 60 minut",
+      "dlaczego": "Ruch daje mi energię do pracy, a konkretny cel sprawia, że nie odpuszczam.",
+      "mierniki": [
+        "3 treningi w tygodniu",
+        "test 10 km w T6 i T12"
+      ]
+    }
+  ],
+  "wydarzenia": {
+    "2": "Ferie dzieci — 3 dni poza domem",
+    "6": "Targi książki (czw–pt)",
+    "9": "Długi weekend, piątek wolny"
+  },
+  "czas_tygodniowo_min": 480,
+  "obciazone": [
+    2,
+    6
+  ],
+  "taktyki": [
+    {
+      "cel": 1,
+      "opis": "Lista 40 wydawnictw z osobą od ilustracji",
+      "minuty": 120,
+      "tygodnie": [
+        1
+      ]
+    },
+    {
+      "cel": 1,
+      "opis": "Nowe portfolio: 12 najlepszych prac w jednym PDF",
+      "minuty": 180,
+      "tygodnie": [
+        1
+      ]
+    },
+    {
+      "cel": 1,
+      "opis": "Wysłać 5 spersonalizowanych maili z portfolio",
+      "minuty": 60,
+      "tygodnie": [
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "cel": 1,
+      "opis": "Follow-up do osób bez odpowiedzi po 7 dniach",
+      "minuty": 30,
+      "tygodnie": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "cel": 1,
+      "opis": "Przygotować 3 pytania i wizytówki na targi",
+      "minuty": 45,
+      "tygodnie": [
+        5
+      ]
+    },
+    {
+      "cel": 1,
+      "opis": "Rozmowy na targach z 6 wydawnictwami z listy",
+      "minuty": 180,
+      "tygodnie": [
+        6
+      ]
+    },
+    {
+      "cel": 1,
+      "opis": "Szablon wyceny i umowy",
+      "minuty": 90,
+      "tygodnie": [
+        7
+      ]
+    },
+    {
+      "cel": 1,
+      "opis": "Rozmowy z wydawnictwami (umówione)",
+      "minuty": 60,
+      "tygodnie": [
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "cel": 1,
+      "opis": "Podsumowanie: co działało w pozyskiwaniu klientów",
+      "minuty": 45,
+      "tygodnie": [
+        12
+      ]
+    },
+    {
+      "cel": 2,
+      "opis": "3 treningi biegowe według planu",
+      "minuty": 150,
+      "tygodnie": [
+        1,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "cel": 2,
+      "opis": "2 krótkie treningi w czasie ferii",
+      "minuty": 60,
+      "tygodnie": [
+        2
+      ]
+    },
+    {
+      "cel": 2,
+      "opis": "2 treningi (targi)",
+      "minuty": 100,
+      "tygodnie": [
+        6
+      ]
+    },
+    {
+      "cel": 2,
+      "opis": "Test 10 km na czas",
+      "minuty": 70,
+      "tygodnie": [
+        6,
+        12
+      ]
+    }
+  ],
+  "trudnosci": "Wysyłanie maili do obcych osób — boję się odmowy. Ferie i targi wybijają z rytmu.",
+  "radzenie": "Maile wysyłam we wtorek rano, zanim zacznę ilustrować. Na ferie i targi zaplanowałam mniej taktyk."
+}

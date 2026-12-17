@@ -6,6 +6,7 @@ Narzędzia z Intencjonalnie, które pomagają przejść od wiedzy do działania.
 | --- | --- |
 | [Intencjonalny tydzień](plugins/intencjonalny-tydzien) | Prowadzony przegląd tygodnia: podsumowanie, wnioski, plan i 3 intencje |
 | [Rozmowy z pracownikami](plugins/rozmowy-z-pracownikami) | Skille dla menedżerów: przygotowanie i podsumowanie spotkania 1:1 |
+| [Planowanie 12-tygodniowego roku](plugins/planowanie-12-tygodniowego-roku) | Cel i mierniki, kalendarz na 12 tygodni, taktyki z czasem; plan w Excelu i PDF |
 
 ## Instalacja
 
